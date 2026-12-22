@@ -18,7 +18,7 @@ Current work
 
 TAD boundaries detection, on Hi-C time-course data 
 
-PhD, Cairo University, Faculty of Biomedical Engineering
+PhD candidate, Cairo University, Faculty of Biomedical Engineering
 
 
 Teaching
