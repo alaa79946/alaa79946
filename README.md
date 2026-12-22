@@ -16,7 +16,7 @@ Reproducible, leakage-free benchmarks for genome-structure models
 Current work
 
 
-Rebuilding and extending EpiTADformer for the RAD21 question, on Hi-C time-course data (GSE104333)
+TAD boundaries detection, on Hi-C time-course data 
 
 PhD, Cairo University, Faculty of Biomedical Engineering
 
